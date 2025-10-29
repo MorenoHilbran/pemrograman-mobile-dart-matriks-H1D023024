@@ -1,1 +1,16 @@
 # pemrograman-mobile-dart-matriks-H1D023024
+
+# Penjelasan Kode
+# 1. Fungsi celsiusToFahrenheit()
+- Parameter: celsius → nilai suhu dalam satuan Celsius. <br>
+- Rumus konversi: (C × 9/5) + 32 untuk mendapatkan Fahrenheit. <br>
+- Fungsi ini mengembalikan (return) hasil konversi dalam bentuk double.
+
+# 2. Fungsi fahrenheitToCelsius()
+- Parameter: fahrenheit → nilai suhu dalam satuan Fahrenheit.<br>
+- Rumus konversi: (F − 32) × 5/9 untuk mendapatkan Celsius. <br>
+- Fungsi ini mengembalikan (return) hasil konversi dalam bentuk double.
+
+# 3. Fungsi main()
+- suhu = 31 → nilai input dalam Celsius.
+- hasil = celsiusToFahrenheit(suhu) → memanggil fungsi untuk konversi.
